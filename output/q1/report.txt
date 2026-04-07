@@ -1,0 +1,16 @@
+Problem 1(f): Low-pass filter demonstration
+Chosen cutoff frequency: omega_c = 3.0000
+Chosen filter parameter: a = 1.7321 = sqrt(3)
+
+Input: u(t) = sin(t) + sin(10t)
+Filter gain at omega = 1:  |H(i)|     = 0.8660
+Filter gain at omega = 10: |H(i10)|   = 0.1707
+Phase at omega = 1:        angle(H(i))   = -0.5236 rad
+Phase at omega = 10:       angle(H(i10)) = -1.3993 rad
+
+Steady-state output:
+y_ss(t) = 0.8660 sin(t -0.5236) + 0.1707 sin(10t -1.3993)
+
+Conclusion: the low-frequency component at omega = 1 passes
+through with small attenuation, while the high-frequency
+component at omega = 10 is strongly attenuated.
