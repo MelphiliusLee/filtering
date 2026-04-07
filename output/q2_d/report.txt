@@ -1,0 +1,21 @@
+Problem 2(d): High-pass filter plots
+Chosen cutoff frequency: omega_c = 3.0000
+
+Transfer function:
+H(s) = s / (s + omega_c)
+
+Magnitude response:
+|H(i omega)| = omega / sqrt(omega_c^2 + omega^2)
+
+Phase response:
+phase H(i omega) = pi/2 - atan(omega / omega_c)
+
+At omega = omega_c = 3.0000:
+|H(i omega_c)| = 0.7071
+phase H(i omega_c) = 0.7854 rad
+phase H(i omega_c) = 45.0000 degrees
+
+Conclusion: the magnitude is close to 0 for low frequencies,
+approaches 1 for high frequencies, and equals 1/sqrt(2) at
+the cutoff frequency omega_c. The phase decreases from pi/2
+toward 0 as omega increases.
