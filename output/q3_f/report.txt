@@ -1,0 +1,24 @@
+Problem 3(f): Band-pass filter plots
+Chosen parameters:
+omega_L = 2.0000
+omega_H = 8.0000
+omega_0 = 4.0000
+lambda = 10.0000
+R = 1.2500
+
+Transfer function:
+H(s) = R * omega_H * s / ((s + omega_H) * (s + omega_L))
+
+Magnitude response:
+|H(i omega)| = lambda * omega / sqrt((omega_0^2 - omega^2)^2 + lambda^2 * omega^2)
+
+Phase response:
+phase H(i omega) = atan((omega_0^2 - omega^2) / (lambda * omega))
+
+At omega = omega_0 = 4.0000:
+|H(i omega_0)| = 1.0000
+phase H(i omega_0) = 0.0000 rad
+phase H(i omega_0) = 0.0000 degrees
+
+Conclusion: the response is small for omega << omega_0 and omega >> omega_0,
+reaches its maximum value 1 at omega = omega_0, and the phase is 0 at omega_0.

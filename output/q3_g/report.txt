@@ -1,0 +1,22 @@
+Problem 3(g): Band-pass filter demonstration
+Chosen parameters:
+omega_L = 2.0000
+omega_H = 8.0000
+omega_0 = 4.0000
+lambda = 10.0000
+R = 1.2500
+
+Input: u(t) = sin(t) + sin(4t) + sin(12t)
+Filter gain at omega = 1:  |H(i)|      = 0.5547
+Filter gain at omega = 4:  |H(i4)|     = 1.0000
+Filter gain at omega = 12: |H(i12)|    = 0.6839
+Phase at omega = 1:        angle(H(i))   = 0.9828 rad
+Phase at omega = 4:        angle(H(i4))  = 0.0000 rad
+Phase at omega = 12:       angle(H(i12)) = -0.8176 rad
+
+Steady-state output:
+y_ss(t) = 0.5547 sin(t +0.9828) + 1.0000 sin(4t +0.0000) + 0.6839 sin(12t -0.8176)
+
+Conclusion: the component near the band center omega_0 = 4 passes
+through most strongly, while the lower-frequency component omega = 1
+and the higher-frequency component omega = 12 are attenuated.
